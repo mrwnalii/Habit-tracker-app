@@ -1,0 +1,10 @@
+{
+  "description": "Track and manage daily habits effortlessly with customizable goals and progress insights to boost productivity and personal growth.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
